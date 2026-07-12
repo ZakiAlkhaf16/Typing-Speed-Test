@@ -5,11 +5,10 @@ function App() {
   return (
     <>
       <div className="App">
-        {TopBar(0)}
+      <TopBar />
         <MainPage />
         </div>
     </>
   )
 }
-
 export default App
